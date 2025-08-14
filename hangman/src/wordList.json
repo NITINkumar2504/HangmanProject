@@ -1,0 +1,37 @@
+{
+  "easy": [
+    "apple", "ball", "cat", "dog", "fish", "tree", "book", "star", "moon", "car", "sun", "hat", "fan", "bed", "box"
+  ],
+  "animals": [
+    "tiger", "zebra", "monkey", "dolphin", "rabbit", "panda", "giraffe", "elephant", "koala", "leopard",
+    "jaguar", "buffalo", "penguin", "hamster", "flamingo"
+  ],
+  "countries": [
+    "india", "japan", "france", "brazil", "norway", "canada", "mexico", "germany", "sweden", "egypt",
+    "china", "thailand", "argentina", "russia", "australia"
+  ],
+  "medium": [
+    "jungle", "window", "ladder", "carpet", "helmet", "wallet", "candle", "orange", "engine", "tissue",
+    "planet", "rocket", "pillow", "basket", "artist"
+  ],
+  "professions": [
+    "doctor", "lawyer", "teacher", "dentist", "plumber", "soldier", "cashier", "farmer", "singer", "actor",
+    "pilot", "barber", "tailor", "chef", "driver"
+  ],
+  "fantasy": [
+    "dragon", "unicorn", "vampire", "goblin", "phoenix", "mermaid", "griffin", "werewolf", "centaur",
+    "troll", "banshee", "chimera", "kraken", "elf", "ogre"
+  ],
+  "hard": [
+    "awkward", "zephyr", "cryptic", "pharaoh", "iceberg", "rhythm", "galaxy", "cyclone", "eclipse",
+    "mystery", "nucleus", "tsunami", "nebula", "vampire", "harmony"
+  ],
+  "household": [
+    "mirror", "closet", "blender", "curtain", "freezer", "drawer", "cushion", "faucet", "doormat",
+    "carpet", "pillow", "toaster", "hanger", "vacuum", "kettle"
+  ],
+  "programming": [
+    "python", "java", "object", "string", "binary", "array", "method", "pointer", "class", "loop",
+    "stack", "vector", "module", "import", "syntax"
+  ]
+}
